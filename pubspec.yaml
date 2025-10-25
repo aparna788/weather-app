@@ -1,0 +1,19 @@
+name: simple_weather_app
+description: A tiny weather app demo using OpenWeatherMap
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: '^3.9.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
